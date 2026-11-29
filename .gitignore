@@ -1,0 +1,9 @@
+out/
+bin/
+*.class
+
+.vscode/*
+!.vscode/settings.json
+
+.DS_Store
+Thumbs.db
