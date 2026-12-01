@@ -6,7 +6,7 @@ public class Incident implements Comparable<Incident> {
     private int buildingId;
     private int urgency;      
     private int distance;     
-    private int priority;     // W1*urgency + W2*distance lower first
+    private int priority;     
     private int createdAt;    
 
     public Incident(String id, IncidentType type, int buildingId, int urgency, int distance, int priority, int createdAt) {
@@ -53,7 +53,7 @@ public class Incident implements Comparable<Incident> {
         if (priority != other.priority) {
             return priority - other.priority;
         }
-        return createdAt - other.createdAt; // two priorities are equal
+        return createdAt - other.createdAt; 
     }
 
     @Override

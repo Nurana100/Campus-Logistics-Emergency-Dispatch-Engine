@@ -3,7 +3,7 @@ package model;
 public class Road {
     private int fromId;
     private int toId;
-    private int minutes;      //the edge weight
+    private int minutes;      
     private boolean blocked;
 
     public Road(int fromId, int toId, int minutes) {

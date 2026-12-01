@@ -3,9 +3,9 @@ package model;
 public class Parcel {
     private String id;
     private String studentId;
-    private int weight;    // kg
-    private int volume;    // units
-    private int priority;  // 1-10
+    private int weight;    
+    private int volume;    
+    private int priority;  
     private ParcelStatus status;
 
     public Parcel(String id, String studentId, int weight, int volume, int priority, ParcelStatus status) {

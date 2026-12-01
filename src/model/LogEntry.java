@@ -1,4 +1,3 @@
-//immutable
 package model;
 
 public class LogEntry {

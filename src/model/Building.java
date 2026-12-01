@@ -4,7 +4,7 @@ public class Building {
     private int id;        
     private String name;
     private String zone;
-    private int x;         // position on the campus map for GUI
+    private int x;         
     private int y;
 
     public Building(int id, String name, String zone, int x, int y) {
