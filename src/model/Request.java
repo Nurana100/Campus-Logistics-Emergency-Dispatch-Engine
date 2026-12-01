@@ -3,9 +3,9 @@ package model;
 public class Request {
     private String id;
     private RequestType type;
-    private int buildingId;    // where the job is
-    private String parcelId;   // null for MAINTENANCE
-    private int createdAt;     // simulated minutes
+    private int buildingId;    
+    private String parcelId;   
+    private int createdAt;     
 
     public Request(String id, RequestType type, int buildingId, String parcelId, int createdAt) {
         this.id = id;

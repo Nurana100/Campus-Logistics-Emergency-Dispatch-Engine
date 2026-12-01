@@ -1,4 +1,3 @@
-// result Dijstra's 
 package model;
 public class Route{
     private int[] path;
