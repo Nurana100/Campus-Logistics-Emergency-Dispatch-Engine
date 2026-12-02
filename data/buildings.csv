@@ -1,0 +1,15 @@
+id,name,zone,x,y
+101,Building A,Academic,200,200
+102,Building B,Academic,260,170
+103,Student Center (C),Academic,150,260
+104,Building D,Academic,230,300
+105,Building E,Academic,120,340
+106,Library (L),Academic,240,120
+201,Dorm A,Dorms,300,60
+202,Dorm B,Dorms,360,90
+203,Dorm C,Dorms,400,140
+204,Dorm D,Dorms,430,200
+301,Logistics Depot,Services,60,120
+302,Security Office,Services,100,60
+303,Medical Center,Services,160,100
+304,Cafeteria,Services,380,260
