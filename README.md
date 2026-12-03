@@ -6,9 +6,9 @@ CSCI 2304 - Data Structures & Algorithms - Course Project
 
 | Name | Student ID | Role |
 |------|------------|------|
-| Zeynab Shabanli | (ID) | Person A: Storage and project setup |
-| Nurana Aliyeva | (ID) | Person B: Movement |
-| Nahida Aydinli | (ID) | Person C: Control and planning |
+| Zeynab Shabanli | 22040 | Person A: Storage and project setup |
+| Nurana Aliyeva | 23799 | Person B: Movement |
+| Nahida Aydinli | 22041 | Person C: Control and planning |
 
 ## About
 
