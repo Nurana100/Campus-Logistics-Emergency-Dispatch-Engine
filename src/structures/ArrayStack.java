@@ -18,7 +18,7 @@ public class ArrayStack<T> {
         size++;
     }
 
-    @SuppressWarnings("unchecked")
+    
     public T pop() {
         if (size == 0) {
             return null;
@@ -29,7 +29,7 @@ public class ArrayStack<T> {
         return item;
     }
 
-    @SuppressWarnings("unchecked")
+
     public T peek() {
         if (size == 0) {
             return null;
