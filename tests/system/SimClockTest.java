@@ -35,4 +35,20 @@ public class SimClockTest {
         clock.reset();
         assertEquals(0, clock.getCurrentTime());
     }
+
+    @Test
+    public void testNow() {
+        SimClock clock = new SimClock();
+        assertEquals(0, clock.now());
+        clock.tick();
+        assertEquals(Config.TIME_STEP, clock.now());
+    }
+
+    @Test
+    public void testAdvance() {
+        SimClock clock = new SimClock();
+        clock.advance(10);
+        clock.advance(15);
+        assertEquals(25, clock.now());
+    }
 }
