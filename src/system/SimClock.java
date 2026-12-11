@@ -1,23 +1,18 @@
 package system;
 
 public class SimClock {
-    private int currentTime;
+    private int minutes;
     public SimClock() {
-        currentTime = 0;
+        minutes = 0;
     }
     public int now() {
-        return currentTime;
+        return minutes;
     }
-    public void advance(int minutes) {
-        currentTime += minutes;
-    }
-    public int getCurrentTime() {
-        return now();
-    }
-    public void tick() {
-        advance(Config.TIME_STEP);
-    }
-    public void reset() {
-        currentTime = 0;
+    public boolean advance(int step) {
+        if (step <= 0) {
+            return false;
+        }
+        minutes += step;
+        return true;
     }
 }
