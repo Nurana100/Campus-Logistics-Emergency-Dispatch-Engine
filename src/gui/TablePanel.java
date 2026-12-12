@@ -1,19 +1,23 @@
 package gui;
 
 import java.awt.BorderLayout;
+import java.awt.Component;
 import java.awt.Dimension;
 import java.awt.FlowLayout;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
+import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 import javax.swing.JTable;
+import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 
 public class TablePanel extends JPanel {
 
     private final DefaultTableModel model;
     private final JButton button;
+    private final JLabel info;
 
     public TablePanel(String title, String[] columns, String buttonText) {
         super(new BorderLayout());
@@ -33,6 +37,17 @@ public class TablePanel extends JPanel {
         table.setIntercellSpacing(new Dimension(0, 0));
         table.setFillsViewportHeight(true);
         table.setBackground(Theme.WHITE);
+        table.setDefaultRenderer(Object.class, new DefaultTableCellRenderer() {
+            @Override
+            public Component getTableCellRendererComponent(JTable t, Object value, boolean selected,
+                                                           boolean focused, int row, int column) {
+                super.getTableCellRendererComponent(t, value, selected, focused, row, column);
+                if (!selected) {
+                    setForeground(Theme.colorFor(String.valueOf(value)));
+                }
+                return this;
+            }
+        });
         table.getTableHeader().setFont(Theme.UI);
         table.getTableHeader().setForeground(Theme.MUTED);
         table.getTableHeader().setBackground(Theme.WHITE);
@@ -50,6 +65,10 @@ public class TablePanel extends JPanel {
         bar.setBackground(Theme.WHITE);
         bar.setBorder(BorderFactory.createMatteBorder(1, 0, 0, 0, Theme.BORDER));
         bar.add(button);
+        info = new JLabel("");
+        info.setFont(Theme.UI);
+        info.setForeground(Theme.MUTED);
+        bar.add(info);
         inner.add(bar, BorderLayout.SOUTH);
 
         add(Theme.box(title, inner), BorderLayout.CENTER);
@@ -61,6 +80,10 @@ public class TablePanel extends JPanel {
 
     public void clear() {
         model.setRowCount(0);
+    }
+
+    public void setInfo(String text) {
+        info.setText(text);
     }
 
     public JButton getButton() {

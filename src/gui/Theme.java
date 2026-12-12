@@ -31,6 +31,18 @@ public final class Theme {
 
     private Theme() {}
 
+    public static Color colorFor(String value) {
+        switch (value) {
+            case "AVAILABLE": return GREEN;
+            case "BUSY": return AMBER;
+            case "OFFLINE": return MUTED;
+            case "MEDICAL": return RED;
+            case "FIRE": return AMBER;
+            case "SECURITY": return BLUE;
+            default: return TEXT;
+        }
+    }
+
     public static JButton button(String text) {
         JButton b = new JButton(text);
         b.setFont(UI);

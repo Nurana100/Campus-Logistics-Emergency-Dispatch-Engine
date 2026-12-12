@@ -9,6 +9,7 @@ import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import system.DispatchEngine;
 
 public class StartWindow extends JFrame {
 
@@ -36,7 +37,7 @@ public class StartWindow extends JFrame {
         JButton start = Theme.primaryButton("Load sample campus");
         JButton exit = Theme.button("Exit");
         start.addActionListener(e -> {
-            new MainWindow().setVisible(true);
+            new MainWindow(new DispatchEngine("data")).setVisible(true);
             dispose();
         });
         exit.addActionListener(e -> System.exit(0));
