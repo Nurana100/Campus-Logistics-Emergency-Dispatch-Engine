@@ -1,5 +1,8 @@
+import gui.StartWindow;
+import javax.swing.SwingUtilities;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("CLEDE starting...");
+        SwingUtilities.invokeLater(() -> new StartWindow().setVisible(true));
     }
 }
