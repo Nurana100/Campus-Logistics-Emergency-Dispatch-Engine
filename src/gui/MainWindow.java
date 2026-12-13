@@ -49,7 +49,7 @@ public class MainWindow extends JFrame {
     public MainWindow(DispatchEngine engine) {
         this.engine = engine;
         setTitle("CLEDE - Campus dispatch");
-        setSize(1440, 780);
+        setSize(970, 950);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
